@@ -187,7 +187,7 @@
     "@awesome-cordova-plugins/in-app-browser": "6.9.0",
     "@capacitor-community/bluetooth-le": "github:mytonwallet-org/capacitor-bluetooth-le#0ac4f47716a9fbccbd7184384dcfab69d8fede97",
     "@capacitor-mlkit/barcode-scanning": "6.2.0",
-    "@capacitor/android": "6.1.2",
+    "@capacitor/android": "6.2.0",
     "@capacitor/app": "6.0.1",
     "@capacitor/app-launcher": "6.0.2",
     "@capacitor/clipboard": "6.0.1",
