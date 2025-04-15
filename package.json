@@ -227,7 +227,7 @@
     "stream-browserify": "3.0.0",
     "tonapi-sdk-js": "2.0.7",
     "tonweb-mnemonic": "1.0.1",
-    "tronweb": "6.0.0",
+    "tronweb": "6.0.2",
     "tweetnacl": "1.0.3",
     "v8-compile-cache": "2.4.0",
     "webextension-polyfill": "0.12.0"
