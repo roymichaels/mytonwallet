@@ -198,7 +198,7 @@
     "@capacitor/keyboard": "6.0.3",
     "@capacitor/push-notifications": "6.0.2",
     "@capacitor/share": "6.0.2",
-    "@capgo/capacitor-native-biometric": "github:mytonwallet-org/capacitor-native-biometric#15ac58cbf555bd47278d6488cb3c3a069c0ea821",
+    "@capgo/capacitor-native-biometric": "8.3.6",
     "@capgo/native-audio": "6.4.21",
     "@ledgerhq/hw-transport-webhid": "6.29.4",
     "@ledgerhq/hw-transport-webusb": "6.29.4",
